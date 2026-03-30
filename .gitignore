@@ -1,0 +1,8 @@
+# Node / TypeScript
+node_modules/
+dist/
+build/
+*.js.map
+.env
+.env.local
+*.tsbuildinfo
